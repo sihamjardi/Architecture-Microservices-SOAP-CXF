@@ -1,0 +1,4 @@
+com\acme\cxf\implm\HellowServiceImplm.class
+com\acme\cxf\api\HelloService.class
+com\acme\cxf\modele\Person.class
+com\acme\cxf\Serveur.class
